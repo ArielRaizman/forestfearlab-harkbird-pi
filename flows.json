@@ -1,0 +1,6763 @@
+[
+    {
+        "id": "ecbbe1d9.b2a26",
+        "type": "tab",
+        "label": "Manual",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "8be184d1.7bb368",
+        "type": "tab",
+        "label": "Scheduled",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "d5858300.55406",
+        "type": "subflow",
+        "name": "Subflow 1",
+        "info": "",
+        "in": [],
+        "out": []
+    },
+    {
+        "id": "cf1c738d.00ad9",
+        "type": "ui_tab",
+        "name": "Manual recording",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "10949f95.f20d4",
+        "type": "ui_tab",
+        "name": "Scheduled recording",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "e383344.44a65c8",
+        "type": "ui_group",
+        "name": "Recording",
+        "tab": "cf1c738d.00ad9",
+        "order": 1,
+        "disp": true,
+        "width": "10",
+        "collapse": false
+    },
+    {
+        "id": "3fc97bfe.9aedc4",
+        "type": "ui_group",
+        "name": "Time",
+        "tab": "cf1c738d.00ad9",
+        "order": 2,
+        "disp": true,
+        "width": "10",
+        "collapse": false
+    },
+    {
+        "id": "e5dcd9a8.7536e8",
+        "type": "ui_group",
+        "name": "Log",
+        "tab": "cf1c738d.00ad9",
+        "order": 3,
+        "disp": true,
+        "width": "10",
+        "collapse": false
+    },
+    {
+        "id": "67bf5126.871c2",
+        "type": "ui_group",
+        "name": "Recording",
+        "tab": "10949f95.f20d4",
+        "order": 1,
+        "disp": true,
+        "width": "10",
+        "collapse": false
+    },
+    {
+        "id": "c1e06d6d.d5503",
+        "type": "ui_group",
+        "name": "Time",
+        "tab": "10949f95.f20d4",
+        "order": 2,
+        "disp": true,
+        "width": "10",
+        "collapse": false
+    },
+    {
+        "id": "d96742fe.96f41",
+        "type": "ui_group",
+        "name": "Log",
+        "tab": "10949f95.f20d4",
+        "order": 3,
+        "disp": true,
+        "width": 10,
+        "collapse": false
+    },
+    {
+        "id": "a1ef0172.19e7c",
+        "type": "ui_group",
+        "name": "Power management",
+        "tab": "10949f95.f20d4",
+        "order": 4,
+        "disp": true,
+        "width": "10",
+        "collapse": false
+    },
+    {
+        "id": "3e12a858.a2b7f8",
+        "type": "ui_group",
+        "name": "Power management",
+        "tab": "cf1c738d.00ad9",
+        "order": 4,
+        "disp": true,
+        "width": "10",
+        "collapse": false
+    },
+    {
+        "id": "475d1e03.b268b",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "reset": false
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#0eb8c0",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#097479",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "YYYY/MM/DD",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "2e51a292.e9967e",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "loop count",
+        "field": "i",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "0",
+        "x": 1750,
+        "y": 600,
+        "wires": [
+            [
+                "e50e5a81.974dc8"
+            ]
+        ]
+    },
+    {
+        "id": "e50e5a81.974dc8",
+        "type": "switch",
+        "z": "ecbbe1d9.b2a26",
+        "name": "i",
+        "property": "i",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "lt",
+                "v": "recloop",
+                "vt": "global"
+            },
+            {
+                "t": "gte",
+                "v": "recloop",
+                "vt": "global"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1870,
+        "y": 700,
+        "wires": [
+            [
+                "732b81df.268d7",
+                "844a6e74.8833"
+            ],
+            [
+                "cd678e2f.3558b"
+            ]
+        ]
+    },
+    {
+        "id": "1f282da9.d03822",
+        "type": "function",
+        "z": "ecbbe1d9.b2a26",
+        "name": "i++",
+        "func": "msg.i++;\n\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 2450,
+        "y": 1000,
+        "wires": [
+            [
+                "e50e5a81.974dc8"
+            ]
+        ]
+    },
+    {
+        "id": "8be61ee3.f4439",
+        "type": "debug",
+        "z": "ecbbe1d9.b2a26",
+        "name": "終了",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "complete": "payload",
+        "x": 2490,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "51009d8c.4cc864",
+        "type": "debug",
+        "z": "ecbbe1d9.b2a26",
+        "name": "\"i loop\"",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 2530,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "cd678e2f.3558b",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "ループ後の処理",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "ループ終了",
+        "x": 2100,
+        "y": 800,
+        "wires": [
+            [
+                "8be61ee3.f4439"
+            ]
+        ]
+    },
+    {
+        "id": "732b81df.268d7",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "\"i回目\"",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{i}} loop",
+        "x": 2070,
+        "y": 760,
+        "wires": [
+            [
+                "51009d8c.4cc864"
+            ]
+        ]
+    },
+    {
+        "id": "844a6e74.8833",
+        "type": "exec",
+        "z": "ecbbe1d9.b2a26",
+        "command": "sudo sh /home/pi/rec_manual.sh",
+        "addpay": "payload",
+        "append": "global.device_tmp",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 1910,
+        "y": 900,
+        "wires": [
+            [],
+            [
+                "bf7393be.9c134"
+            ],
+            [
+                "ed159ac4.6eec78"
+            ]
+        ]
+    },
+    {
+        "id": "6edb5e4.1155fa",
+        "type": "exec",
+        "z": "ecbbe1d9.b2a26",
+        "command": "sudo killall arecord",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 1670,
+        "y": 1040,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "a1f14247.0bbfc",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "kill",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1670,
+        "y": 980,
+        "wires": [
+            [
+                "844a6e74.8833"
+            ]
+        ]
+    },
+    {
+        "id": "5c02b5f6.e0212c",
+        "type": "debug",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 1430,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "7c3c8104.21d43",
+        "type": "switch",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "property": "recnum",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "null"
+            },
+            {
+                "t": "nnull"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 290,
+        "y": 400,
+        "wires": [
+            [
+                "10f693af.1381bc"
+            ],
+            [
+                "a3b46d25.a0916"
+            ]
+        ]
+    },
+    {
+        "id": "29035013.51e67",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "msg.recnum",
+        "field": "recnum",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{payload}}",
+        "output": "str",
+        "x": 1630,
+        "y": 1520,
+        "wires": [
+            [
+                "cdfe0608.89d048",
+                "c0682f31.c062c"
+            ]
+        ]
+    },
+    {
+        "id": "400e4c2b.236104",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "msg.recloop",
+        "field": "recloop",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{payload}}",
+        "output": "str",
+        "x": 1630,
+        "y": 1580,
+        "wires": [
+            [
+                "83b5d2dd.2d9e6"
+            ]
+        ]
+    },
+    {
+        "id": "89dbc9c2.23e708",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "recnum",
+                "pt": "global",
+                "to": "recnum",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1990,
+        "y": 1520,
+        "wires": [
+            [
+                "e4933aca.715b08"
+            ]
+        ]
+    },
+    {
+        "id": "cdfe0608.89d048",
+        "type": "function",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "func": "msg.recnum = msg.recnum * 60 -10;\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 1800,
+        "y": 1520,
+        "wires": [
+            [
+                "89dbc9c2.23e708"
+            ]
+        ]
+    },
+    {
+        "id": "fce85171.9e90e",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "passed",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{global.recnum}}",
+        "x": 340,
+        "y": 480,
+        "wires": [
+            [
+                "5c02b5f6.e0212c",
+                "bf9fa16d.79f5"
+            ]
+        ]
+    },
+    {
+        "id": "a3b46d25.a0916",
+        "type": "switch",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "property": "recloop",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "empty"
+            },
+            {
+                "t": "nempty"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 510,
+        "y": 440,
+        "wires": [
+            [
+                "dc3638c8.c5c468"
+            ],
+            [
+                "fce85171.9e90e"
+            ]
+        ]
+    },
+    {
+        "id": "1bd2f48a.01fbbb",
+        "type": "debug",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "errloop",
+        "targetType": "msg",
+        "x": 1030,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "dc3638c8.c5c468",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "err msg",
+        "field": "errloop",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "Need to set the number of loops",
+        "x": 680,
+        "y": 460,
+        "wires": [
+            [
+                "1bd2f48a.01fbbb"
+            ]
+        ]
+    },
+    {
+        "id": "10f693af.1381bc",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "err msg",
+        "field": "errtime",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "Need to set recording time",
+        "x": 520,
+        "y": 400,
+        "wires": [
+            [
+                "914f1ebb.8e585"
+            ]
+        ]
+    },
+    {
+        "id": "914f1ebb.8e585",
+        "type": "debug",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "errtime",
+        "targetType": "msg",
+        "x": 710,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "e4933aca.715b08",
+        "type": "debug",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "recnum",
+        "targetType": "msg",
+        "x": 2190,
+        "y": 1520,
+        "wires": []
+    },
+    {
+        "id": "97e34fa.3ad67b",
+        "type": "debug",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "recloop",
+        "targetType": "msg",
+        "x": 2190,
+        "y": 1580,
+        "wires": []
+    },
+    {
+        "id": "83b5d2dd.2d9e6",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "recloop",
+                "pt": "global",
+                "to": "recloop",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1830,
+        "y": 1580,
+        "wires": [
+            [
+                "97e34fa.3ad67b"
+            ]
+        ]
+    },
+    {
+        "id": "2c6f814e.1bd4ce",
+        "type": "ui_button",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "group": "e383344.44a65c8",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Start recording",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "1",
+        "payloadType": "num",
+        "topic": "",
+        "x": 120,
+        "y": 400,
+        "wires": [
+            [
+                "7c3c8104.21d43"
+            ]
+        ]
+    },
+    {
+        "id": "6786e191.5244e",
+        "type": "ui_button",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "group": "e383344.44a65c8",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "stop recording",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "x": 1470,
+        "y": 980,
+        "wires": [
+            [
+                "a1f14247.0bbfc",
+                "6edb5e4.1155fa"
+            ]
+        ]
+    },
+    {
+        "id": "398212e5.9d2d8e",
+        "type": "ui_numeric",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "label": "Recording time [min] in each session",
+        "tooltip": "",
+        "group": "e383344.44a65c8",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "wrap": false,
+        "passthru": true,
+        "topic": "",
+        "format": "{{value}}",
+        "min": "1",
+        "max": "60",
+        "step": 1,
+        "x": 1370,
+        "y": 1520,
+        "wires": [
+            [
+                "29035013.51e67"
+            ]
+        ]
+    },
+    {
+        "id": "59dc7210.57806c",
+        "type": "ui_numeric",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "label": "Loop [times]",
+        "tooltip": "",
+        "group": "e383344.44a65c8",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "wrap": false,
+        "passthru": true,
+        "topic": "",
+        "format": "{{value}}",
+        "min": "1",
+        "max": 10,
+        "step": 1,
+        "x": 1290,
+        "y": 1580,
+        "wires": [
+            [
+                "400e4c2b.236104"
+            ]
+        ]
+    },
+    {
+        "id": "bf7393be.9c134",
+        "type": "ui_text",
+        "z": "ecbbe1d9.b2a26",
+        "group": "e5dcd9a8.7536e8",
+        "order": 1,
+        "width": 10,
+        "height": 3,
+        "name": "",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "x": 1350,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "b873fdb.45d2e",
+        "type": "debug",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "x": 2230,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "eafcf8bc.252048",
+        "type": "ui_text",
+        "z": "ecbbe1d9.b2a26",
+        "group": "e383344.44a65c8",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Recording status",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "x": 810,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "670e730d.847b5c",
+        "type": "watch",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "files": "/mnt/usb1/",
+        "recursive": "",
+        "x": 80,
+        "y": 60,
+        "wires": [
+            [
+                "5be33e13.2115b",
+                "89298164.7361b",
+                "18443aae.d1f3f5"
+            ]
+        ]
+    },
+    {
+        "id": "38601d6b.ed4052",
+        "type": "exec",
+        "z": "ecbbe1d9.b2a26",
+        "command": "sudo sh /home/pi/recording_grep.sh",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 620,
+        "y": 140,
+        "wires": [
+            [
+                "eafcf8bc.252048",
+                "c79880be.6430f"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "5be33e13.2115b",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{payload}}",
+        "output": "str",
+        "x": 300,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "bb3dc088.05de8",
+        "type": "inject",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "repeat": "1",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 130,
+        "y": 200,
+        "wires": [
+            [
+                "29737194.328b0e"
+            ]
+        ]
+    },
+    {
+        "id": "29737194.328b0e",
+        "type": "switch",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "property": "file_flag",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "1",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "0",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 330,
+        "y": 200,
+        "wires": [
+            [
+                "11a4a908.c2fdc7"
+            ],
+            [
+                "ac46d4e7.87bb58"
+            ]
+        ]
+    },
+    {
+        "id": "11a4a908.c2fdc7",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "file_name",
+                "tot": "global"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 320,
+        "y": 140,
+        "wires": [
+            [
+                "38601d6b.ed4052"
+            ]
+        ]
+    },
+    {
+        "id": "89298164.7361b",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "field": "file_flag",
+        "fieldType": "global",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "1",
+        "output": "str",
+        "x": 300,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c79880be.6430f",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "field": "file_flag",
+        "fieldType": "global",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "0",
+        "output": "str",
+        "x": 880,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "18443aae.d1f3f5",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "file_name",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 340,
+        "y": 20,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ac46d4e7.87bb58",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "Recording ready",
+        "output": "str",
+        "x": 540,
+        "y": 220,
+        "wires": [
+            [
+                "eafcf8bc.252048"
+            ]
+        ]
+    },
+    {
+        "id": "5a6febdd.804f84",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo killall arecord",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 350,
+        "y": 340,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "3d84a998.1e56a6",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "msg.recnum",
+        "field": "recnum",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{payload}}",
+        "output": "str",
+        "x": 1010,
+        "y": 1260,
+        "wires": [
+            [
+                "530332d6.39778c"
+            ]
+        ]
+    },
+    {
+        "id": "441bac8.5155254",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "recnum_sec",
+                "pt": "global",
+                "to": "recnum",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1380,
+        "y": 1260,
+        "wires": [
+            [
+                "48ac1a40.94c714"
+            ]
+        ]
+    },
+    {
+        "id": "530332d6.39778c",
+        "type": "function",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "func": "msg.recnum = msg.recnum * 60 - 10;\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 1180,
+        "y": 1260,
+        "wires": [
+            [
+                "441bac8.5155254"
+            ]
+        ]
+    },
+    {
+        "id": "48ac1a40.94c714",
+        "type": "debug",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "recnum",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1610,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "adf5a96d.0722d8",
+        "type": "inject",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "1",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 500,
+        "wires": [
+            [
+                "eab1341f.e73a58"
+            ]
+        ]
+    },
+    {
+        "id": "eab1341f.e73a58",
+        "type": "function",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "func": "var date = new Date();\ndate.setTime(msg.payload);\nmsg.payload = date.toLocaleString();\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 340,
+        "y": 500,
+        "wires": [
+            [
+                "d7311f7.10436e"
+            ]
+        ]
+    },
+    {
+        "id": "c5b7db06.2113f8",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "67bf5126.871c2",
+        "order": 18,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Write the schedule to cron",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "1",
+        "payloadType": "num",
+        "topic": "",
+        "x": 150,
+        "y": 1920,
+        "wires": [
+            [
+                "9035061c.9db728"
+            ]
+        ]
+    },
+    {
+        "id": "dd3139e4.925158",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "67bf5126.871c2",
+        "order": 20,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "stop recording",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "x": 160,
+        "y": 340,
+        "wires": [
+            [
+                "5a6febdd.804f84"
+            ]
+        ]
+    },
+    {
+        "id": "2b4c8868.698158",
+        "type": "ui_numeric",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "Recording time [min] in each session",
+        "tooltip": "",
+        "group": "67bf5126.871c2",
+        "order": 15,
+        "width": 0,
+        "height": 0,
+        "wrap": false,
+        "passthru": true,
+        "topic": "",
+        "format": "{{value}}",
+        "min": "1",
+        "max": "60",
+        "step": "1",
+        "x": 1050,
+        "y": 1200,
+        "wires": [
+            [
+                "3d84a998.1e56a6",
+                "c97601f8.25425"
+            ]
+        ]
+    },
+    {
+        "id": "d7311f7.10436e",
+        "type": "ui_text",
+        "z": "8be184d1.7bb368",
+        "group": "c1e06d6d.d5503",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Node clock time",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 550,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "4323645.174759c",
+        "type": "ui_text",
+        "z": "8be184d1.7bb368",
+        "group": "d96742fe.96f41",
+        "order": 1,
+        "width": 10,
+        "height": 3,
+        "name": "",
+        "label": "",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "x": 2070,
+        "y": 1460,
+        "wires": []
+    },
+    {
+        "id": "53d986b5.dd71b8",
+        "type": "ui_text",
+        "z": "8be184d1.7bb368",
+        "group": "67bf5126.871c2",
+        "order": 21,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Recording status",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "x": 1030,
+        "y": 200,
+        "wires": []
+    },
+    {
+        "id": "15bb6ae.5effb95",
+        "type": "watch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "files": "/mnt/usb1/",
+        "recursive": "",
+        "x": 140,
+        "y": 20,
+        "wires": [
+            [
+                "d2abecd7.79c21",
+                "823b746d.3b8108",
+                "573295d2.adb21c"
+            ]
+        ]
+    },
+    {
+        "id": "b85631d5.effae",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo sh /home/pi/recording_grep.sh",
+        "addpay": "payload",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 740,
+        "y": 140,
+        "wires": [
+            [
+                "53d986b5.dd71b8",
+                "3c0bccf2.ad6244"
+            ],
+            [
+                "66cfe458.74e50c"
+            ],
+            [
+                "66cfe458.74e50c"
+            ]
+        ]
+    },
+    {
+        "id": "d2abecd7.79c21",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{payload}}",
+        "output": "str",
+        "x": 340,
+        "y": 60,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5167d877.e2f898",
+        "type": "inject",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 150,
+        "y": 140,
+        "wires": [
+            [
+                "72a1dde3.68af84"
+            ]
+        ]
+    },
+    {
+        "id": "72a1dde3.68af84",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "file_flag",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "1",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "0",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 310,
+        "y": 140,
+        "wires": [
+            [
+                "c6c42dca.3daf1"
+            ],
+            [
+                "999c91e5.b25e"
+            ]
+        ]
+    },
+    {
+        "id": "c6c42dca.3daf1",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "file_name",
+                "tot": "global"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 480,
+        "y": 140,
+        "wires": [
+            [
+                "b85631d5.effae"
+            ]
+        ]
+    },
+    {
+        "id": "823b746d.3b8108",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "file_flag",
+        "fieldType": "global",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "1",
+        "output": "str",
+        "x": 340,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3c0bccf2.ad6244",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "file_flag",
+        "fieldType": "global",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "0",
+        "output": "str",
+        "x": 1000,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "573295d2.adb21c",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "file_name",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 380,
+        "y": 20,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "999c91e5.b25e",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "Recording ready",
+        "output": "str",
+        "x": 460,
+        "y": 180,
+        "wires": [
+            [
+                "53d986b5.dd71b8"
+            ]
+        ]
+    },
+    {
+        "id": "3b3befeb.efdd6",
+        "type": "ui_switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "Sun",
+        "tooltip": "",
+        "group": "67bf5126.871c2",
+        "order": 4,
+        "width": 2,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 1630,
+        "y": 580,
+        "wires": [
+            [
+                "f3d95ce.799faa"
+            ]
+        ]
+    },
+    {
+        "id": "63c87783.7ae928",
+        "type": "ui_switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "Mon",
+        "tooltip": "",
+        "group": "67bf5126.871c2",
+        "order": 5,
+        "width": 2,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 1630,
+        "y": 660,
+        "wires": [
+            [
+                "54cad498.5795bc"
+            ]
+        ]
+    },
+    {
+        "id": "16c6cb4.3e45035",
+        "type": "ui_switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "Wed",
+        "tooltip": "",
+        "group": "67bf5126.871c2",
+        "order": 8,
+        "width": 2,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 1630,
+        "y": 820,
+        "wires": [
+            [
+                "b2dd7646.b1df38"
+            ]
+        ]
+    },
+    {
+        "id": "d8a7bf74.2e826",
+        "type": "ui_switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "Tue",
+        "tooltip": "",
+        "group": "67bf5126.871c2",
+        "order": 6,
+        "width": 2,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 1630,
+        "y": 740,
+        "wires": [
+            [
+                "90a847db.baa1e8"
+            ]
+        ]
+    },
+    {
+        "id": "eb164065.d0e8a",
+        "type": "ui_switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "Thu",
+        "tooltip": "",
+        "group": "67bf5126.871c2",
+        "order": 9,
+        "width": 2,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 1630,
+        "y": 900,
+        "wires": [
+            [
+                "c3b917c3.d4b578"
+            ]
+        ]
+    },
+    {
+        "id": "e06787c.6136978",
+        "type": "ui_switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "Fri",
+        "tooltip": "",
+        "group": "67bf5126.871c2",
+        "order": 10,
+        "width": 2,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 1630,
+        "y": 980,
+        "wires": [
+            [
+                "e0e6d323.242d7"
+            ]
+        ]
+    },
+    {
+        "id": "7ad44140.0d431",
+        "type": "ui_switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "Sat",
+        "tooltip": "",
+        "group": "67bf5126.871c2",
+        "order": 11,
+        "width": 2,
+        "height": 1,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "x": 1630,
+        "y": 1060,
+        "wires": [
+            [
+                "f553efac.2321c"
+            ]
+        ]
+    },
+    {
+        "id": "5f992e3.512a0d",
+        "type": "ui_numeric",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "From",
+        "tooltip": "(0-24)",
+        "group": "67bf5126.871c2",
+        "order": 13,
+        "width": 4,
+        "height": 1,
+        "wrap": false,
+        "passthru": true,
+        "topic": "",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "24",
+        "step": 1,
+        "x": 950,
+        "y": 1120,
+        "wires": [
+            [
+                "a4552b07.b92ef8"
+            ]
+        ]
+    },
+    {
+        "id": "333d6f9.394189",
+        "type": "ui_numeric",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "To",
+        "tooltip": "0-24",
+        "group": "67bf5126.871c2",
+        "order": 14,
+        "width": 4,
+        "height": 1,
+        "wrap": false,
+        "passthru": true,
+        "topic": "",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "24",
+        "step": 1,
+        "x": 950,
+        "y": 1160,
+        "wires": [
+            [
+                "fd5301ae.f727b"
+            ]
+        ]
+    },
+    {
+        "id": "97bfc923.535ce8",
+        "type": "ui_text",
+        "z": "8be184d1.7bb368",
+        "group": "67bf5126.871c2",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Schedule",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "x": 380,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "8fe13637.4ae5d8",
+        "type": "ui_text",
+        "z": "8be184d1.7bb368",
+        "group": "67bf5126.871c2",
+        "order": 12,
+        "width": 2,
+        "height": 1,
+        "name": "",
+        "label": "Time",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 250,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "83bfe21.c1de72",
+        "type": "ui_text",
+        "z": "8be184d1.7bb368",
+        "group": "67bf5126.871c2",
+        "order": 7,
+        "width": 2,
+        "height": 1,
+        "name": "",
+        "label": "Day",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 130,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "e9d964dc.1e04d8",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "all",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1650,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "40862943.8900b8",
+        "type": "file",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "filename": "/home/pi/root",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 2150,
+        "y": 2100,
+        "wires": [
+            [
+                "8a4c1cfc.64bfd"
+            ]
+        ]
+    },
+    {
+        "id": "a987f802.083a48",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "cp /home/pi/cron_tmp /home/pi/root",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 360,
+        "y": 2060,
+        "wires": [
+            [
+                "8e7c02cf.6cd24"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "8e7c02cf.6cd24",
+        "type": "delay",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "pauseType": "delay",
+        "timeout": "1",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "1",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": false,
+        "x": 580,
+        "y": 2060,
+        "wires": [
+            [
+                "6fce1082.a944",
+                "cc633d58.57b4a",
+                "36ddb598.e31ada",
+                "a33e0cc8.5e3c1",
+                "6597f347.7706cc",
+                "f9975cfb.22c4",
+                "8e37923c.4ad41"
+            ]
+        ]
+    },
+    {
+        "id": "a4552b07.b92ef8",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "starttime",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1130,
+        "y": 1120,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fd5301ae.f727b",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "endtime",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1130,
+        "y": 1160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "50825c13.b831a4",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "endtime",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "lt",
+                "v": "starttime",
+                "vt": "global"
+            },
+            {
+                "t": "gt",
+                "v": "starttime",
+                "vt": "global"
+            },
+            {
+                "t": "eq",
+                "v": "starttime",
+                "vt": "global"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 1270,
+        "y": 2060,
+        "wires": [
+            [
+                "5578ff5.8f0cb"
+            ],
+            [
+                "c29231b7.289ae"
+            ],
+            [
+                "4965f7ca.209318"
+            ]
+        ]
+    },
+    {
+        "id": "4965f7ca.209318",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "Please set the Start/End time correctly.",
+        "output": "str",
+        "x": 1440,
+        "y": 2000,
+        "wires": [
+            [
+                "4323645.174759c"
+            ]
+        ]
+    },
+    {
+        "id": "c29231b7.289ae",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "Set start time as i",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "starttime",
+                "tot": "global"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1490,
+        "y": 2060,
+        "wires": [
+            [
+                "b8cd5846.ba0de8"
+            ]
+        ]
+    },
+    {
+        "id": "d482c2bf.15ff5",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "start <= end?",
+        "property": "i",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "lt",
+                "v": "endtime",
+                "vt": "global"
+            },
+            {
+                "t": "gte",
+                "v": "endtime",
+                "vt": "global"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1550,
+        "y": 2120,
+        "wires": [
+            [
+                "8fd98d9a.3788e"
+            ],
+            [
+                "befea156.d82fd"
+            ]
+        ]
+    },
+    {
+        "id": "4f76bab3.7d0e44",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "* {{i}} * * {{days}} sh /home/pi/rec.sh",
+        "output": "str",
+        "x": 1940,
+        "y": 2080,
+        "wires": [
+            [
+                "40862943.8900b8"
+            ]
+        ]
+    },
+    {
+        "id": "b8cd5846.ba0de8",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "set i",
+        "field": "i",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{payload}}",
+        "output": "str",
+        "x": 1710,
+        "y": 2060,
+        "wires": [
+            [
+                "d482c2bf.15ff5"
+            ]
+        ]
+    },
+    {
+        "id": "8a4c1cfc.64bfd",
+        "type": "function",
+        "z": "8be184d1.7bb368",
+        "name": "i++",
+        "func": "msg.i++;\n\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 1810,
+        "y": 2320,
+        "wires": [
+            [
+                "d482c2bf.15ff5"
+            ]
+        ]
+    },
+    {
+        "id": "c97601f8.25425",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "recnum_min",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1360,
+        "y": 1200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8fd98d9a.3788e",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "rectime == 60 min?",
+        "property": "recnum_min",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "60",
+                "vt": "str"
+            },
+            {
+                "t": "neq",
+                "v": "60",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1770,
+        "y": 2120,
+        "wires": [
+            [
+                "4f76bab3.7d0e44"
+            ],
+            [
+                "da54b53a.1bdf88"
+            ]
+        ]
+    },
+    {
+        "id": "da54b53a.1bdf88",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "*/{{global.recnum_min}} {{i}} * * {{days}} sh /home/pi/rec.sh",
+        "output": "str",
+        "x": 1940,
+        "y": 2120,
+        "wires": [
+            [
+                "40862943.8900b8"
+            ]
+        ]
+    },
+    {
+        "id": "a7133be5.954028",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "sudo arecord -f S24_3LE -c 8 -r 16000 -d {{global.recnum}} -D hw:{{global.device.0}},{{global.device.1}} /mnt/usb1/`date +%Y%m%d`_`date +%H%M%S`.wav",
+        "output": "str",
+        "x": 1040,
+        "y": 1980,
+        "wires": [
+            [
+                "10217e9e.c514d1"
+            ]
+        ]
+    },
+    {
+        "id": "f9d8f109.44a9c",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo cp /home/pi/rec_tmp.sh /home/pi/rec.sh",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 790,
+        "y": 1980,
+        "wires": [
+            [
+                "a7133be5.954028"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "10217e9e.c514d1",
+        "type": "file",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "filename": "/home/pi/rec.sh",
+        "appendNewline": false,
+        "createDir": false,
+        "overwriteFile": "true",
+        "encoding": "none",
+        "x": 120,
+        "y": 2060,
+        "wires": [
+            [
+                "a987f802.083a48"
+            ]
+        ]
+    },
+    {
+        "id": "f3d95ce.799faa",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "sun",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1800,
+        "y": 580,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "54cad498.5795bc",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "mon",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1800,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "90a847db.baa1e8",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "tue",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1790,
+        "y": 740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b2dd7646.b1df38",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "wed",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1800,
+        "y": 820,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c3b917c3.d4b578",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "thu",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1790,
+        "y": 900,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e0e6d323.242d7",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "fri",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1790,
+        "y": 980,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f553efac.2321c",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "sat",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1790,
+        "y": 1060,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "befea156.d82fd",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo cp /home/pi/root /var/spool/cron/crontabs/root",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 1670,
+        "y": 2180,
+        "wires": [
+            [
+                "5d21122d.bbd13c"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "5d21122d.bbd13c",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo service cron start",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 1980,
+        "y": 2180,
+        "wires": [
+            [
+                "35662735.815e38"
+            ],
+            [
+                "6369010d.35b08"
+            ],
+            [
+                "6369010d.35b08"
+            ]
+        ]
+    },
+    {
+        "id": "ec2a2e1f.ffaf",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo ls /mnt/usb1",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 330,
+        "y": 1380,
+        "wires": [
+            [
+                "92b48f79.0ff8f"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "468497ef.d96228",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "d96742fe.96f41",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Check file list",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "x": 130,
+        "y": 1380,
+        "wires": [
+            [
+                "ec2a2e1f.ffaf"
+            ]
+        ]
+    },
+    {
+        "id": "b4ea0c3c.d4d7",
+        "type": "function",
+        "z": "8be184d1.7bb368",
+        "name": "transform data to correct format",
+        "func": "//as per info panel, the data needs to be formatted\n//as [ \"Choice 1\", \"Choice 2\", {\"Choice 3\":\"3\"} ]\n//and sent in msg.options.\nmsg.options = [];//create empty array\nfor(let i = 0; i < msg.payload.length; i++){\n    let row = msg.payload[i]; //get the row\n//    let opt = {};//make new opt object\n//    opt[row[0]] = row[1]; //add a propery to object called row[0] & set its value to row[1]\n//    msg.options.push(opt);//add the opt to array    \n    msg.options.push(row)\n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 1190,
+        "y": 1380,
+        "wires": [
+            [
+                "9a0fc2d1.28307"
+            ]
+        ]
+    },
+    {
+        "id": "9a0fc2d1.28307",
+        "type": "ui_dropdown",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "",
+        "tooltip": "",
+        "place": "Select option",
+        "group": "d96742fe.96f41",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "options": [
+            {
+                "label": "",
+                "value": "",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "",
+        "x": 1400,
+        "y": 1380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "92b48f79.0ff8f",
+        "type": "split",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "splt": "\\n",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "payload",
+        "x": 510,
+        "y": 1380,
+        "wires": [
+            [
+                "e6c12644.4962c8"
+            ]
+        ]
+    },
+    {
+        "id": "566ddabe.56b8f4",
+        "type": "join",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "mode": "custom",
+        "build": "array",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "accumulate": false,
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 990,
+        "y": 1380,
+        "wires": [
+            [
+                "b4ea0c3c.d4d7"
+            ]
+        ]
+    },
+    {
+        "id": "e6c12644.4962c8",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "neq",
+                "v": "\"\"",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "\"\"",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 630,
+        "y": 1380,
+        "wires": [
+            [
+                "566ddabe.56b8f4"
+            ],
+            [
+                "1a4d6756.a93a19"
+            ]
+        ]
+    },
+    {
+        "id": "1a4d6756.a93a19",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "complete",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 790,
+        "y": 1420,
+        "wires": [
+            [
+                "566ddabe.56b8f4"
+            ]
+        ]
+    },
+    {
+        "id": "35662735.815e38",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "The schedule has been written in cron.\nRecording will be conducted from {{global.starttime}}:00 to {{global.endtime}}:00 using the device {{global.card_num}},{{global.device_num}}",
+        "output": "str",
+        "x": 2260,
+        "y": 2180,
+        "wires": [
+            [
+                "4323645.174759c",
+                "477801c7.b9c52"
+            ]
+        ]
+    },
+    {
+        "id": "a7e3c45e.50dd38",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "a1ef0172.19e7c",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Shutdown",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "Shutdown?",
+        "payloadType": "str",
+        "topic": "",
+        "x": 120,
+        "y": 1560,
+        "wires": [
+            [
+                "c2ba50a0.bd3af"
+            ]
+        ]
+    },
+    {
+        "id": "c2ba50a0.bd3af",
+        "type": "ui_toast",
+        "z": "8be184d1.7bb368",
+        "position": "dialog",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 1,
+        "ok": "OK",
+        "cancel": "Cancel",
+        "raw": false,
+        "topic": "",
+        "name": "Shutdown?",
+        "x": 310,
+        "y": 1560,
+        "wires": [
+            [
+                "716dae28.f6a2e"
+            ]
+        ]
+    },
+    {
+        "id": "716dae28.f6a2e",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "OK",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Cancel",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 490,
+        "y": 1560,
+        "wires": [
+            [
+                "68bfffb7.67f19"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "68bfffb7.67f19",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo shutdown now",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 720,
+        "y": 1560,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "a3302976.21b808",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "a1ef0172.19e7c",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Reboot",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "Reboot?",
+        "payloadType": "str",
+        "topic": "",
+        "x": 120,
+        "y": 1640,
+        "wires": [
+            [
+                "2272d1d4.d8531e"
+            ]
+        ]
+    },
+    {
+        "id": "2272d1d4.d8531e",
+        "type": "ui_toast",
+        "z": "8be184d1.7bb368",
+        "position": "dialog",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 1,
+        "ok": "OK",
+        "cancel": "Cancel",
+        "raw": false,
+        "topic": "",
+        "name": "Reboot?",
+        "x": 300,
+        "y": 1640,
+        "wires": [
+            [
+                "1792b72e.888b89"
+            ]
+        ]
+    },
+    {
+        "id": "1792b72e.888b89",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "OK",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Cancel",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 490,
+        "y": 1640,
+        "wires": [
+            [
+                "dc26c5d3.b14ce8"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "dc26c5d3.b14ce8",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo reboot",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 690,
+        "y": 1640,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "7d83d99.d07cd28",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "d96742fe.96f41",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Clear storage",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "Clear storage?",
+        "payloadType": "str",
+        "topic": "",
+        "x": 140,
+        "y": 1720,
+        "wires": [
+            [
+                "cc44ac2f.a82e8"
+            ]
+        ]
+    },
+    {
+        "id": "cc44ac2f.a82e8",
+        "type": "ui_toast",
+        "z": "8be184d1.7bb368",
+        "position": "dialog",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 1,
+        "ok": "OK",
+        "cancel": "Cancel",
+        "raw": false,
+        "topic": "",
+        "name": "Clear storage",
+        "x": 320,
+        "y": 1720,
+        "wires": [
+            [
+                "fc58606f.8ccfe"
+            ]
+        ]
+    },
+    {
+        "id": "fc58606f.8ccfe",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "OK",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Cancel",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 490,
+        "y": 1720,
+        "wires": [
+            [
+                "e1e269a4.1b9938"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "e1e269a4.1b9938",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo rm /mnt/usb1/*",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 720,
+        "y": 1720,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "c970e9a9.cc6c18",
+        "type": "inject",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "repeat": "",
+        "crontab": "00 04 * * 4",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 1470,
+        "y": 40,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c134649.f791298",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo rm /mnt/usb1/*",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 1700,
+        "y": 40,
+        "wires": [
+            [],
+            [
+                "1a3a0dbf.9947c2"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "1a3a0dbf.9947c2",
+        "type": "debug",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "x": 1910,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "668aeae1.e0c914",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "67bf5126.871c2",
+        "order": 17,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Check device",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "x": 140,
+        "y": 1480,
+        "wires": [
+            [
+                "eeeae924.c57588"
+            ]
+        ]
+    },
+    {
+        "id": "eeeae924.c57588",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "arecord -l",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 340,
+        "y": 1480,
+        "wires": [
+            [
+                "4323645.174759c"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "2f78b34f.02704c",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "card_num",
+                "pt": "global",
+                "to": "payload[0]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 380,
+        "y": 1240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "f4e6c26a.f50ac",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "device_num",
+                "pt": "global",
+                "to": "payload[1]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 380,
+        "y": 1280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6ac57d63.4bfde4",
+        "type": "file",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "filename": "/home/pi/setting",
+        "appendNewline": false,
+        "createDir": false,
+        "overwriteFile": "true",
+        "encoding": "none",
+        "x": 2200,
+        "y": 2320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9035061c.9db728",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "card_num",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "null"
+            },
+            {
+                "t": "nnull"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 390,
+        "y": 1920,
+        "wires": [
+            [
+                "d66f9f0.209896"
+            ],
+            [
+                "d2c17140.00c82"
+            ]
+        ]
+    },
+    {
+        "id": "d66f9f0.209896",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "This is the payload: {{payload}} !",
+        "output": "str",
+        "x": 720,
+        "y": 1920,
+        "wires": [
+            [
+                "4323645.174759c"
+            ]
+        ]
+    },
+    {
+        "id": "760071d7.3180a",
+        "type": "ui_text_input",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "label": "Microhpone (card#, device#; e.g. 1,0)",
+        "tooltip": "",
+        "group": "67bf5126.871c2",
+        "order": 16,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "",
+        "x": 210,
+        "y": 1180,
+        "wires": [
+            [
+                "e6fea13b.492ab"
+            ]
+        ]
+    },
+    {
+        "id": "e6fea13b.492ab",
+        "type": "split",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "splt": ",",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "",
+        "x": 450,
+        "y": 1180,
+        "wires": [
+            [
+                "abd63276.a57f8"
+            ]
+        ]
+    },
+    {
+        "id": "abd63276.a57f8",
+        "type": "join",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "mode": "custom",
+        "build": "array",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "accumulate": false,
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 570,
+        "y": 1180,
+        "wires": [
+            [
+                "69ba8f36.b08f5"
+            ]
+        ]
+    },
+    {
+        "id": "d2c17140.00c82",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "device_num",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "null"
+            },
+            {
+                "t": "nnull"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 390,
+        "y": 1980,
+        "wires": [
+            [
+                "d66f9f0.209896"
+            ],
+            [
+                "f9d8f109.44a9c"
+            ]
+        ]
+    },
+    {
+        "id": "4897c263.b8e35c",
+        "type": "inject",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 600,
+        "wires": [
+            [
+                "936c2612.e244b8"
+            ]
+        ]
+    },
+    {
+        "id": "936c2612.e244b8",
+        "type": "file in",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "filename": "/home/pi/setting",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "x": 340,
+        "y": 600,
+        "wires": [
+            [
+                "92b34292.fee33"
+            ]
+        ]
+    },
+    {
+        "id": "92b34292.fee33",
+        "type": "split",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "splt": " ",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "payload",
+        "x": 510,
+        "y": 600,
+        "wires": [
+            [
+                "d4d2cdaa.4680f"
+            ]
+        ]
+    },
+    {
+        "id": "d4d2cdaa.4680f",
+        "type": "join",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "mode": "custom",
+        "build": "array",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "accumulate": false,
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 130,
+        "y": 660,
+        "wires": [
+            [
+                "42f49809.e773c8",
+                "36757186.7f407e",
+                "1874eff.1fcb51",
+                "11371e4e.793e72",
+                "b5cfd34b.49477",
+                "864b42dc.58591",
+                "8e626edb.e6f32",
+                "79bbd0e3.ac35d",
+                "4a179f7c.529dc",
+                "5a0e90d3.eb7e8",
+                "80606521.7264b8",
+                "68c88965.e35a78"
+            ]
+        ]
+    },
+    {
+        "id": "42f49809.e773c8",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "day_load",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[0]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 560,
+        "y": 660,
+        "wires": [
+            [
+                "bc4d7855.1a8068"
+            ]
+        ]
+    },
+    {
+        "id": "bc4d7855.1a8068",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "true",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "false",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 910,
+        "y": 480,
+        "wires": [
+            [
+                "48e2a96d.6d89d8"
+            ],
+            [
+                "cf1a73c0.6fe52"
+            ]
+        ]
+    },
+    {
+        "id": "48e2a96d.6d89d8",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 480,
+        "wires": [
+            [
+                "3089cdea.12b952"
+            ]
+        ]
+    },
+    {
+        "id": "36757186.7f407e",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "start_time_load",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[8]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 580,
+        "y": 980,
+        "wires": [
+            [
+                "5f992e3.512a0d"
+            ]
+        ]
+    },
+    {
+        "id": "1874eff.1fcb51",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "end_time_load",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[9]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 580,
+        "y": 1020,
+        "wires": [
+            [
+                "333d6f9.394189"
+            ]
+        ]
+    },
+    {
+        "id": "11371e4e.793e72",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "session_time_load",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[10]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 590,
+        "y": 1060,
+        "wires": [
+            [
+                "2b4c8868.698158"
+            ]
+        ]
+    },
+    {
+        "id": "b5cfd34b.49477",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "device_load",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[11]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 570,
+        "y": 1100,
+        "wires": [
+            [
+                "760071d7.3180a"
+            ]
+        ]
+    },
+    {
+        "id": "477801c7.b9c52",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{global.all}} {{global.sun}} {{global.mon}} {{global.tue}} {{global.wed}} {{global.thu}} {{global.fri}} {{global.sat}} {{global.starttime}} {{global.endtime}} {{global.recnum_min}} {{global.device}}",
+        "output": "str",
+        "x": 2020,
+        "y": 2320,
+        "wires": [
+            [
+                "6ac57d63.4bfde4"
+            ]
+        ]
+    },
+    {
+        "id": "69ba8f36.b08f5",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "device",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 150,
+        "y": 1240,
+        "wires": [
+            [
+                "2f78b34f.02704c",
+                "f4e6c26a.f50ac"
+            ]
+        ]
+    },
+    {
+        "id": "6fce1082.a944",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "sun",
+        "property": "sun",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 850,
+        "y": 2060,
+        "wires": [
+            [
+                "fbf1614.8755ea"
+            ]
+        ]
+    },
+    {
+        "id": "fbf1614.8755ea",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "days",
+                "pt": "msg",
+                "to": "0",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1010,
+        "y": 2060,
+        "wires": [
+            [
+                "50825c13.b831a4"
+            ]
+        ]
+    },
+    {
+        "id": "cc633d58.57b4a",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "mon",
+        "property": "mon",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 850,
+        "y": 2100,
+        "wires": [
+            [
+                "36b209eb.a5d4e6"
+            ]
+        ]
+    },
+    {
+        "id": "36b209eb.a5d4e6",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "days",
+                "pt": "msg",
+                "to": "1",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1010,
+        "y": 2100,
+        "wires": [
+            [
+                "50825c13.b831a4"
+            ]
+        ]
+    },
+    {
+        "id": "36ddb598.e31ada",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "tue",
+        "property": "tue",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 850,
+        "y": 2140,
+        "wires": [
+            [
+                "f1e367e3.27d3e8"
+            ]
+        ]
+    },
+    {
+        "id": "f1e367e3.27d3e8",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "days",
+                "pt": "msg",
+                "to": "2",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1010,
+        "y": 2140,
+        "wires": [
+            [
+                "50825c13.b831a4"
+            ]
+        ]
+    },
+    {
+        "id": "a33e0cc8.5e3c1",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "wed",
+        "property": "wed",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 850,
+        "y": 2180,
+        "wires": [
+            [
+                "9828e5f8.0d6068"
+            ]
+        ]
+    },
+    {
+        "id": "9828e5f8.0d6068",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "days",
+                "pt": "msg",
+                "to": "3",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1010,
+        "y": 2180,
+        "wires": [
+            [
+                "50825c13.b831a4"
+            ]
+        ]
+    },
+    {
+        "id": "6597f347.7706cc",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "thu",
+        "property": "thu",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 850,
+        "y": 2220,
+        "wires": [
+            [
+                "e18ec038.81c1d"
+            ]
+        ]
+    },
+    {
+        "id": "e18ec038.81c1d",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "days",
+                "pt": "msg",
+                "to": "4",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1010,
+        "y": 2220,
+        "wires": [
+            [
+                "50825c13.b831a4"
+            ]
+        ]
+    },
+    {
+        "id": "f9975cfb.22c4",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "fri",
+        "property": "fri",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 850,
+        "y": 2260,
+        "wires": [
+            [
+                "6a4c02e5.40d81c"
+            ]
+        ]
+    },
+    {
+        "id": "6a4c02e5.40d81c",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "days",
+                "pt": "msg",
+                "to": "5",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1010,
+        "y": 2260,
+        "wires": [
+            [
+                "50825c13.b831a4"
+            ]
+        ]
+    },
+    {
+        "id": "8e37923c.4ad41",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "sat",
+        "property": "sat",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "true"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 850,
+        "y": 2300,
+        "wires": [
+            [
+                "6593f704.6a9788"
+            ]
+        ]
+    },
+    {
+        "id": "6593f704.6a9788",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "days",
+                "pt": "msg",
+                "to": "6",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1010,
+        "y": 2300,
+        "wires": [
+            [
+                "50825c13.b831a4"
+            ]
+        ]
+    },
+    {
+        "id": "864b42dc.58591",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "day_load_sun",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[1]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 580,
+        "y": 700,
+        "wires": [
+            [
+                "8ac678c5.52fb18"
+            ]
+        ]
+    },
+    {
+        "id": "8e626edb.e6f32",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "day_load_mon",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[2]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 580,
+        "y": 740,
+        "wires": [
+            [
+                "bcd0fb4f.0aa3f8"
+            ]
+        ]
+    },
+    {
+        "id": "79bbd0e3.ac35d",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "day_load_tue",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[3]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 580,
+        "y": 780,
+        "wires": [
+            [
+                "3afa9a7a.57b676"
+            ]
+        ]
+    },
+    {
+        "id": "4a179f7c.529dc",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "day_load_wed",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[4]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 580,
+        "y": 820,
+        "wires": [
+            [
+                "4e1575f0.b506fc"
+            ]
+        ]
+    },
+    {
+        "id": "5a0e90d3.eb7e8",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "day_load_thu",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[5]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 580,
+        "y": 860,
+        "wires": [
+            [
+                "3d4a84fd.e881cc"
+            ]
+        ]
+    },
+    {
+        "id": "80606521.7264b8",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "day_load_fri",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[6]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 570,
+        "y": 900,
+        "wires": [
+            [
+                "a5f51c3c.2ab87"
+            ]
+        ]
+    },
+    {
+        "id": "68c88965.e35a78",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "day_load_sat",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[7]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 570,
+        "y": 940,
+        "wires": [
+            [
+                "429a1fa9.628be"
+            ]
+        ]
+    },
+    {
+        "id": "8ac678c5.52fb18",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "true",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "false",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 910,
+        "y": 560,
+        "wires": [
+            [
+                "72d9fcb.3f10f04"
+            ],
+            [
+                "1c9ed323.ce46dd"
+            ]
+        ]
+    },
+    {
+        "id": "72d9fcb.3f10f04",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 560,
+        "wires": [
+            [
+                "3b3befeb.efdd6"
+            ]
+        ]
+    },
+    {
+        "id": "1c9ed323.ce46dd",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 600,
+        "wires": [
+            [
+                "3b3befeb.efdd6"
+            ]
+        ]
+    },
+    {
+        "id": "bcd0fb4f.0aa3f8",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "true",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "false",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 910,
+        "y": 640,
+        "wires": [
+            [
+                "f24076a4.29dd08"
+            ],
+            [
+                "f473b775.d1c818"
+            ]
+        ]
+    },
+    {
+        "id": "f24076a4.29dd08",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 640,
+        "wires": [
+            [
+                "63c87783.7ae928"
+            ]
+        ]
+    },
+    {
+        "id": "f473b775.d1c818",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 680,
+        "wires": [
+            [
+                "63c87783.7ae928"
+            ]
+        ]
+    },
+    {
+        "id": "3afa9a7a.57b676",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "true",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "false",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 910,
+        "y": 720,
+        "wires": [
+            [
+                "30608dfe.a32ee2"
+            ],
+            [
+                "86742d1a.560b8"
+            ]
+        ]
+    },
+    {
+        "id": "30608dfe.a32ee2",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 720,
+        "wires": [
+            [
+                "d8a7bf74.2e826"
+            ]
+        ]
+    },
+    {
+        "id": "86742d1a.560b8",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 760,
+        "wires": [
+            [
+                "d8a7bf74.2e826"
+            ]
+        ]
+    },
+    {
+        "id": "4e1575f0.b506fc",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "true",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "false",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 910,
+        "y": 800,
+        "wires": [
+            [
+                "5b385127.57a38"
+            ],
+            [
+                "18e0121c.81987e"
+            ]
+        ]
+    },
+    {
+        "id": "5b385127.57a38",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 800,
+        "wires": [
+            [
+                "16c6cb4.3e45035"
+            ]
+        ]
+    },
+    {
+        "id": "18e0121c.81987e",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 840,
+        "wires": [
+            [
+                "16c6cb4.3e45035"
+            ]
+        ]
+    },
+    {
+        "id": "3d4a84fd.e881cc",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "true",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "false",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 910,
+        "y": 880,
+        "wires": [
+            [
+                "d27541ef.ed166"
+            ],
+            [
+                "6a68570b.456308"
+            ]
+        ]
+    },
+    {
+        "id": "d27541ef.ed166",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 880,
+        "wires": [
+            [
+                "eb164065.d0e8a"
+            ]
+        ]
+    },
+    {
+        "id": "6a68570b.456308",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 920,
+        "wires": [
+            [
+                "eb164065.d0e8a"
+            ]
+        ]
+    },
+    {
+        "id": "a5f51c3c.2ab87",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "true",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "false",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 910,
+        "y": 960,
+        "wires": [
+            [
+                "924498e.69a6668"
+            ],
+            [
+                "9fec8e66.db2ee"
+            ]
+        ]
+    },
+    {
+        "id": "924498e.69a6668",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 960,
+        "wires": [
+            [
+                "e06787c.6136978"
+            ]
+        ]
+    },
+    {
+        "id": "9fec8e66.db2ee",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 1000,
+        "wires": [
+            [
+                "e06787c.6136978"
+            ]
+        ]
+    },
+    {
+        "id": "429a1fa9.628be",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "true",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "false",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 910,
+        "y": 1040,
+        "wires": [
+            [
+                "689e3b6c.68e9d4"
+            ],
+            [
+                "9f06d76a.66c688"
+            ]
+        ]
+    },
+    {
+        "id": "689e3b6c.68e9d4",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 1040,
+        "wires": [
+            [
+                "7ad44140.0d431"
+            ]
+        ]
+    },
+    {
+        "id": "9f06d76a.66c688",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 1080,
+        "wires": [
+            [
+                "7ad44140.0d431"
+            ]
+        ]
+    },
+    {
+        "id": "601b152f.a6ea6c",
+        "type": "file",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "filename": "/home/pi/root",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 2130,
+        "y": 2440,
+        "wires": [
+            [
+                "2b6c35e3.0fc5fa"
+            ]
+        ]
+    },
+    {
+        "id": "5578ff5.8f0cb",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "Set start time as i",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "starttime",
+                "tot": "global"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1470,
+        "y": 2400,
+        "wires": [
+            [
+                "fa798b3a.c78ee8"
+            ]
+        ]
+    },
+    {
+        "id": "4710f645.71ab78",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "start <= 24?",
+        "property": "i",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "lt",
+                "v": "24",
+                "vt": "num"
+            },
+            {
+                "t": "eq",
+                "v": "24",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1530,
+        "y": 2460,
+        "wires": [
+            [
+                "28369bf3.1e64b4"
+            ],
+            [
+                "1f6fcbd9.1e6854"
+            ]
+        ]
+    },
+    {
+        "id": "20084ac5.7e1c36",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "* {{i}} * * {{days}} sh /home/pi/rec.sh",
+        "output": "str",
+        "x": 1920,
+        "y": 2420,
+        "wires": [
+            [
+                "601b152f.a6ea6c"
+            ]
+        ]
+    },
+    {
+        "id": "fa798b3a.c78ee8",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "set i",
+        "field": "i",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{payload}}",
+        "output": "str",
+        "x": 1630,
+        "y": 2400,
+        "wires": [
+            [
+                "4710f645.71ab78"
+            ]
+        ]
+    },
+    {
+        "id": "2b6c35e3.0fc5fa",
+        "type": "function",
+        "z": "8be184d1.7bb368",
+        "name": "i++",
+        "func": "msg.i++;\n\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 1790,
+        "y": 2540,
+        "wires": [
+            [
+                "4710f645.71ab78"
+            ]
+        ]
+    },
+    {
+        "id": "28369bf3.1e64b4",
+        "type": "switch",
+        "z": "8be184d1.7bb368",
+        "name": "rectime == 60 min?",
+        "property": "recnum_min",
+        "propertyType": "global",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "60",
+                "vt": "str"
+            },
+            {
+                "t": "neq",
+                "v": "60",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1750,
+        "y": 2460,
+        "wires": [
+            [
+                "20084ac5.7e1c36"
+            ],
+            [
+                "db47c5b0.5f8c38"
+            ]
+        ]
+    },
+    {
+        "id": "db47c5b0.5f8c38",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "*/{{global.recnum_min}} {{i}} * * {{days}} sh /home/pi/rec.sh",
+        "output": "str",
+        "x": 1920,
+        "y": 2460,
+        "wires": [
+            [
+                "601b152f.a6ea6c"
+            ]
+        ]
+    },
+    {
+        "id": "1f6fcbd9.1e6854",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "Set start time as i",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "1",
+                "tot": "num"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1530,
+        "y": 2540,
+        "wires": [
+            [
+                "b8cd5846.ba0de8"
+            ]
+        ]
+    },
+    {
+        "id": "3089cdea.12b952",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "67bf5126.871c2",
+        "order": 2,
+        "width": 2,
+        "height": 1,
+        "passthru": false,
+        "label": "All ON",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "",
+        "x": 1310,
+        "y": 480,
+        "wires": [
+            [
+                "3b3befeb.efdd6",
+                "63c87783.7ae928",
+                "d8a7bf74.2e826",
+                "16c6cb4.3e45035",
+                "eb164065.d0e8a",
+                "e06787c.6136978",
+                "7ad44140.0d431",
+                "e9d964dc.1e04d8"
+            ]
+        ]
+    },
+    {
+        "id": "1f8cd661.b6027a",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "67bf5126.871c2",
+        "order": 3,
+        "width": 2,
+        "height": 1,
+        "passthru": false,
+        "label": "All OFF",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "false",
+        "payloadType": "bool",
+        "topic": "",
+        "x": 1320,
+        "y": 520,
+        "wires": [
+            [
+                "e9d964dc.1e04d8",
+                "3b3befeb.efdd6",
+                "63c87783.7ae928",
+                "d8a7bf74.2e826",
+                "eb164065.d0e8a",
+                "e06787c.6136978",
+                "7ad44140.0d431",
+                "16c6cb4.3e45035"
+            ]
+        ]
+    },
+    {
+        "id": "cf1a73c0.6fe52",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "true",
+                "tot": "bool"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1060,
+        "y": 520,
+        "wires": [
+            [
+                "1f8cd661.b6027a"
+            ]
+        ]
+    },
+    {
+        "id": "38f6cdd1.870942",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "",
+        "addpay": true,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 930,
+        "y": 1820,
+        "wires": [
+            [],
+            [
+                "4323645.174759c"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "28a419bf.691486",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "c1e06d6d.d5503",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Adjust time",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "",
+        "x": 110,
+        "y": 1820,
+        "wires": [
+            [
+                "d69ccd43.ba583"
+            ]
+        ]
+    },
+    {
+        "id": "20be1062.b8da4",
+        "type": "ui_template",
+        "z": "8be184d1.7bb368",
+        "group": "c1e06d6d.d5503",
+        "name": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "format": "<p>{{msg.payload}}</p>\n<script>\n(function() {\n    var count = 0\n    function testit(msg,scope) {\n        var d = new Date();\n        scope.send({payload: String(d.valueOf())});\n    }\n    \n    (function(scope) {\n //       scope.send({payload: \"preload\"});   // this gets sent when the view is opened in the browser\n        scope.$watch('msg', function(msg) {\n            if (msg) {\n                testit(msg, scope);\n            }\n        });\n    })(scope);\n})();\n</script>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "x": 420,
+        "y": 1820,
+        "wires": [
+            [
+                "8749fa6b.a4eae8",
+                "846d629a.53cec"
+            ]
+        ]
+    },
+    {
+        "id": "9261a935.64e828",
+        "type": "ui_template",
+        "z": "8be184d1.7bb368",
+        "group": "c1e06d6d.d5503",
+        "name": "Clock Toolbar",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "format": "<script id=\"titleScript\" type=\"text/javascript\">\n\n$(function() {\n    if($('.md-toolbar-tools').length != 0){\n        loadClock();\n    }else setTimeout(loadClock, 500)\n});\n\nfunction loadClock(){\n    $('#clock').remove();\n    var toolbar = $('.md-toolbar-tools');\n    \n    var div = $('<div/>');\n    var p = $('<p/ id=\"clock\">');\n    \n    div.append(p);\n    div[0].style.margin = '1px 1px 1px auto';\n    toolbar.append(div);\n\n    function displayTitle(lh) {\n        p.text(lh); \n    }\n    \n    function upTime() {\n        var d = new Date();\n        p.text(\"Client clock time: \" + d.toLocaleString());\n    }\n\n    if(document.clockInterval){ \n            clearInterval(document.clockInterval);\n            document.clockInterval = null;\n    }\n        \n    document.clockInterval = setInterval(upTime,1000);\n}\n\n</script>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "global",
+        "x": 120,
+        "y": 1980,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8749fa6b.a4eae8",
+        "type": "function",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "func": "msg.payload = [msg.payload.substr(0,10), msg.payload.substr(10,3)]\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 600,
+        "y": 1820,
+        "wires": [
+            [
+                "4fc8e2b6.71adcc"
+            ]
+        ]
+    },
+    {
+        "id": "4fc8e2b6.71adcc",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "sudo date +%s.%N -s @{{payload.0}}.{{payload.1}}",
+        "output": "str",
+        "x": 760,
+        "y": 1820,
+        "wires": [
+            [
+                "38f6cdd1.870942"
+            ]
+        ]
+    },
+    {
+        "id": "846d629a.53cec",
+        "type": "function",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "func": "var date = new Date();\ndate.setTime(msg.payload);\nmsg.payload = date.toLocaleString();\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 600,
+        "y": 1780,
+        "wires": [
+            [
+                "56115b3c.136c64"
+            ]
+        ]
+    },
+    {
+        "id": "56115b3c.136c64",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "The node clock has been set to {{payload}}",
+        "output": "str",
+        "x": 760,
+        "y": 1780,
+        "wires": [
+            [
+                "4323645.174759c"
+            ]
+        ]
+    },
+    {
+        "id": "7e9e795a.45b528",
+        "type": "inject",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "1",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 1180,
+        "wires": [
+            [
+                "684e6082.1a5f1"
+            ]
+        ]
+    },
+    {
+        "id": "684e6082.1a5f1",
+        "type": "function",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "func": "var date = new Date();\ndate.setTime(msg.payload);\nmsg.payload = date.toLocaleString();\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 360,
+        "y": 1180,
+        "wires": [
+            [
+                "b5854b46.f52e88"
+            ]
+        ]
+    },
+    {
+        "id": "b5854b46.f52e88",
+        "type": "ui_text",
+        "z": "ecbbe1d9.b2a26",
+        "group": "3fc97bfe.9aedc4",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Node clock time",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "x": 570,
+        "y": 1180,
+        "wires": []
+    },
+    {
+        "id": "b8dfa0ca.70ebe",
+        "type": "exec",
+        "z": "ecbbe1d9.b2a26",
+        "command": "",
+        "addpay": true,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 950,
+        "y": 1340,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "6ac1e6cf.cb5598",
+        "type": "ui_button",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "group": "3fc97bfe.9aedc4",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Adjust time",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "true",
+        "payloadType": "bool",
+        "topic": "",
+        "x": 130,
+        "y": 1340,
+        "wires": [
+            [
+                "6eb2bf46.d941f"
+            ]
+        ]
+    },
+    {
+        "id": "232ff9e3.407de6",
+        "type": "ui_template",
+        "z": "ecbbe1d9.b2a26",
+        "group": "3fc97bfe.9aedc4",
+        "name": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "format": "<p>{{msg.payload}}</p>\n<script>\n(function() {\n    var count = 0\n    function testit(msg,scope) {\n        var d = new Date();\n        scope.send({payload: String(d.valueOf())});\n    }\n    \n    (function(scope) {\n //       scope.send({payload: \"preload\"});   // this gets sent when the view is opened in the browser\n        scope.$watch('msg', function(msg) {\n            if (msg) {\n                testit(msg, scope);\n            }\n        });\n    })(scope);\n})();\n</script>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "x": 460,
+        "y": 1340,
+        "wires": [
+            [
+                "f7ebad7c.1341a",
+                "1472716.cb22b8f"
+            ]
+        ]
+    },
+    {
+        "id": "f7ebad7c.1341a",
+        "type": "function",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "func": "msg.payload = [msg.payload.substr(0,10), msg.payload.substr(10,3)]\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 620,
+        "y": 1340,
+        "wires": [
+            [
+                "7c4afb51.a14024"
+            ]
+        ]
+    },
+    {
+        "id": "7c4afb51.a14024",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "sudo date +%s.%N -s @{{payload.0}}.{{payload.1}}",
+        "output": "str",
+        "x": 780,
+        "y": 1340,
+        "wires": [
+            [
+                "b8dfa0ca.70ebe"
+            ]
+        ]
+    },
+    {
+        "id": "1472716.cb22b8f",
+        "type": "function",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "func": "var date = new Date();\ndate.setTime(msg.payload);\nmsg.payload = date.toLocaleString();\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 620,
+        "y": 1300,
+        "wires": [
+            [
+                "19e63338.6ae83d"
+            ]
+        ]
+    },
+    {
+        "id": "19e63338.6ae83d",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "The node clock has been set to {{payload}}",
+        "output": "str",
+        "x": 780,
+        "y": 1300,
+        "wires": [
+            [
+                "bf7393be.9c134"
+            ]
+        ]
+    },
+    {
+        "id": "6eb2bf46.d941f",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 300,
+        "y": 1340,
+        "wires": [
+            [
+                "232ff9e3.407de6"
+            ]
+        ]
+    },
+    {
+        "id": "d69ccd43.ba583",
+        "type": "change",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 260,
+        "y": 1820,
+        "wires": [
+            [
+                "20be1062.b8da4"
+            ]
+        ]
+    },
+    {
+        "id": "ff41be8e.dfdf9",
+        "type": "ui_button",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "group": "3e12a858.a2b7f8",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Shutdown",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "Shutdown?",
+        "payloadType": "str",
+        "topic": "",
+        "x": 1480,
+        "y": 1160,
+        "wires": [
+            [
+                "dfae7ded.06876"
+            ]
+        ]
+    },
+    {
+        "id": "dfae7ded.06876",
+        "type": "ui_toast",
+        "z": "ecbbe1d9.b2a26",
+        "position": "dialog",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 1,
+        "ok": "OK",
+        "cancel": "Cancel",
+        "raw": false,
+        "topic": "",
+        "name": "Shutdown?",
+        "x": 1670,
+        "y": 1160,
+        "wires": [
+            [
+                "4e65e49.0e3471c"
+            ]
+        ]
+    },
+    {
+        "id": "4e65e49.0e3471c",
+        "type": "switch",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "OK",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Cancel",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1850,
+        "y": 1160,
+        "wires": [
+            [
+                "cf3a9229.167dc"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "cf3a9229.167dc",
+        "type": "exec",
+        "z": "ecbbe1d9.b2a26",
+        "command": "sudo shutdown now",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 2080,
+        "y": 1160,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "3bec85e1.246c2a",
+        "type": "ui_button",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "group": "3e12a858.a2b7f8",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Reboot",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "Reboot?",
+        "payloadType": "str",
+        "topic": "",
+        "x": 1480,
+        "y": 1240,
+        "wires": [
+            [
+                "ef77e637.539f48"
+            ]
+        ]
+    },
+    {
+        "id": "ef77e637.539f48",
+        "type": "ui_toast",
+        "z": "ecbbe1d9.b2a26",
+        "position": "dialog",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 1,
+        "ok": "OK",
+        "cancel": "Cancel",
+        "raw": false,
+        "topic": "",
+        "name": "Reboot?",
+        "x": 1660,
+        "y": 1240,
+        "wires": [
+            [
+                "ab9d3afe.60c978"
+            ]
+        ]
+    },
+    {
+        "id": "ab9d3afe.60c978",
+        "type": "switch",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "OK",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Cancel",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1850,
+        "y": 1240,
+        "wires": [
+            [
+                "183184ba.9ec2cb"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "183184ba.9ec2cb",
+        "type": "exec",
+        "z": "ecbbe1d9.b2a26",
+        "command": "sudo reboot",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 2050,
+        "y": 1240,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "7379fb82.36be24",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "card_num",
+                "pt": "global",
+                "to": "payload[0]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1540,
+        "y": 1700,
+        "wires": [
+            [
+                "9ac60c6e.4f7ad"
+            ]
+        ]
+    },
+    {
+        "id": "935833f0.8d9ab",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "device_num",
+                "pt": "global",
+                "to": "payload[1]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1540,
+        "y": 1740,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "feab4a3d.1739a8",
+        "type": "ui_text_input",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "label": "Microhpone (card#, device#; e.g. 1,0)",
+        "tooltip": "",
+        "group": "e383344.44a65c8",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "",
+        "x": 1370,
+        "y": 1640,
+        "wires": [
+            [
+                "a89f2f8b.3021d"
+            ]
+        ]
+    },
+    {
+        "id": "a89f2f8b.3021d",
+        "type": "split",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "splt": ",",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "",
+        "x": 1610,
+        "y": 1640,
+        "wires": [
+            [
+                "6870587d.1fbd98"
+            ]
+        ]
+    },
+    {
+        "id": "6870587d.1fbd98",
+        "type": "join",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "mode": "custom",
+        "build": "array",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "accumulate": false,
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 1730,
+        "y": 1640,
+        "wires": [
+            [
+                "cf704c1f.6f46b"
+            ]
+        ]
+    },
+    {
+        "id": "cf704c1f.6f46b",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "device",
+                "pt": "global",
+                "to": "payload",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1310,
+        "y": 1700,
+        "wires": [
+            [
+                "7379fb82.36be24",
+                "935833f0.8d9ab"
+            ]
+        ]
+    },
+    {
+        "id": "3825373f.12bc98",
+        "type": "ui_button",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "group": "e383344.44a65c8",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Check device",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "x": 1520,
+        "y": 1100,
+        "wires": [
+            [
+                "cc992c77.cbc0b"
+            ]
+        ]
+    },
+    {
+        "id": "cc992c77.cbc0b",
+        "type": "exec",
+        "z": "ecbbe1d9.b2a26",
+        "command": "arecord -l",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 1860,
+        "y": 1100,
+        "wires": [
+            [
+                "bf7393be.9c134"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "37189188.12c8ae",
+        "type": "inject",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 480,
+        "y": 1440,
+        "wires": [
+            [
+                "6b0a8121.ab77b"
+            ]
+        ]
+    },
+    {
+        "id": "6b0a8121.ab77b",
+        "type": "file in",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "filename": "/home/pi/setting_manual",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "x": 710,
+        "y": 1440,
+        "wires": [
+            [
+                "7b27724e.ef727c"
+            ]
+        ]
+    },
+    {
+        "id": "7b27724e.ef727c",
+        "type": "split",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "splt": " ",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "payload",
+        "x": 930,
+        "y": 1440,
+        "wires": [
+            [
+                "9de5411b.f38fb"
+            ]
+        ]
+    },
+    {
+        "id": "9de5411b.f38fb",
+        "type": "join",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "mode": "custom",
+        "build": "array",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "accumulate": false,
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 550,
+        "y": 1500,
+        "wires": [
+            [
+                "c9641a5f.835078",
+                "638a097d.1376c8",
+                "3b226f6c.40549"
+            ]
+        ]
+    },
+    {
+        "id": "c9641a5f.835078",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "device_load",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[2]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 930,
+        "y": 1620,
+        "wires": [
+            [
+                "feab4a3d.1739a8"
+            ]
+        ]
+    },
+    {
+        "id": "b5fb9fc3.3fe24",
+        "type": "exec",
+        "z": "ecbbe1d9.b2a26",
+        "command": "sudo ls /mnt/usb1",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 350,
+        "y": 1840,
+        "wires": [
+            [
+                "51a22e61.effab"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "c060037a.3f11",
+        "type": "ui_button",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "group": "e5dcd9a8.7536e8",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Check file list",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "",
+        "x": 150,
+        "y": 1840,
+        "wires": [
+            [
+                "b5fb9fc3.3fe24"
+            ]
+        ]
+    },
+    {
+        "id": "804321ec.30cc3",
+        "type": "function",
+        "z": "ecbbe1d9.b2a26",
+        "name": "transform data to correct format",
+        "func": "//as per info panel, the data needs to be formatted\n//as [ \"Choice 1\", \"Choice 2\", {\"Choice 3\":\"3\"} ]\n//and sent in msg.options.\nmsg.options = [];//create empty array\nfor(let i = 0; i < msg.payload.length; i++){\n    let row = msg.payload[i]; //get the row\n//    let opt = {};//make new opt object\n//    opt[row[0]] = row[1]; //add a propery to object called row[0] & set its value to row[1]\n//    msg.options.push(opt);//add the opt to array    \n    msg.options.push(row)\n}\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "x": 1210,
+        "y": 1840,
+        "wires": [
+            [
+                "e141f142.e4a5d"
+            ]
+        ]
+    },
+    {
+        "id": "e141f142.e4a5d",
+        "type": "ui_dropdown",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "label": "",
+        "tooltip": "",
+        "place": "Select option",
+        "group": "e5dcd9a8.7536e8",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "multiple": false,
+        "options": [
+            {
+                "label": "",
+                "value": "",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "",
+        "x": 1420,
+        "y": 1840,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "51a22e61.effab",
+        "type": "split",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "splt": "\\n",
+        "spltType": "str",
+        "arraySplt": 1,
+        "arraySpltType": "len",
+        "stream": false,
+        "addname": "payload",
+        "x": 530,
+        "y": 1840,
+        "wires": [
+            [
+                "b5ec0838.d14c38"
+            ]
+        ]
+    },
+    {
+        "id": "f80dee91.e4c5b",
+        "type": "join",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "mode": "custom",
+        "build": "array",
+        "property": "payload",
+        "propertyType": "msg",
+        "key": "topic",
+        "joiner": "\\n",
+        "joinerType": "str",
+        "accumulate": false,
+        "timeout": "",
+        "count": "",
+        "reduceRight": false,
+        "reduceExp": "",
+        "reduceInit": "",
+        "reduceInitType": "",
+        "reduceFixup": "",
+        "x": 1010,
+        "y": 1840,
+        "wires": [
+            [
+                "804321ec.30cc3"
+            ]
+        ]
+    },
+    {
+        "id": "b5ec0838.d14c38",
+        "type": "switch",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "neq",
+                "v": "\"\"",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "\"\"",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 650,
+        "y": 1840,
+        "wires": [
+            [
+                "f80dee91.e4c5b"
+            ],
+            [
+                "9703e9b6.2d4f98"
+            ]
+        ]
+    },
+    {
+        "id": "9703e9b6.2d4f98",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "complete",
+                "pt": "msg",
+                "to": "",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 810,
+        "y": 1880,
+        "wires": [
+            [
+                "f80dee91.e4c5b"
+            ]
+        ]
+    },
+    {
+        "id": "c91a4fd8.2263c",
+        "type": "ui_button",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "group": "e5dcd9a8.7536e8",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Clear storage",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "Clear storage?",
+        "payloadType": "str",
+        "topic": "",
+        "x": 160,
+        "y": 2000,
+        "wires": [
+            [
+                "fc598144.83b6b"
+            ]
+        ]
+    },
+    {
+        "id": "fc598144.83b6b",
+        "type": "ui_toast",
+        "z": "ecbbe1d9.b2a26",
+        "position": "dialog",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 1,
+        "ok": "OK",
+        "cancel": "Cancel",
+        "raw": false,
+        "topic": "",
+        "name": "Clear storage",
+        "x": 340,
+        "y": 2000,
+        "wires": [
+            [
+                "1d7f9051.5b092"
+            ]
+        ]
+    },
+    {
+        "id": "1d7f9051.5b092",
+        "type": "switch",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "OK",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Cancel",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 510,
+        "y": 2000,
+        "wires": [
+            [
+                "147cffeb.a0bfd"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "147cffeb.a0bfd",
+        "type": "exec",
+        "z": "ecbbe1d9.b2a26",
+        "command": "sudo rm /mnt/usb1/*",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 740,
+        "y": 2000,
+        "wires": [
+            [],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "bf9fa16d.79f5",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "sudo arecord -f S24_3LE -c 8 -r 16000 -d {{global.recnum}} -D hw:{{global.device.0}},{{global.device.1}} /mnt/usb1/`date +%Y%m%d`_`date +%H%M%S`.wav",
+        "output": "str",
+        "x": 660,
+        "y": 560,
+        "wires": [
+            [
+                "30a47d37.5e4852"
+            ]
+        ]
+    },
+    {
+        "id": "30a47d37.5e4852",
+        "type": "file",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "filename": "/home/pi/rec_manual.sh",
+        "appendNewline": false,
+        "createDir": false,
+        "overwriteFile": "true",
+        "encoding": "none",
+        "x": 910,
+        "y": 560,
+        "wires": [
+            [
+                "6c5b552e.b6766c"
+            ]
+        ]
+    },
+    {
+        "id": "ed159ac4.6eec78",
+        "type": "switch",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "property": "payload.code",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "null"
+            },
+            {
+                "t": "eq",
+                "v": "0",
+                "vt": "num"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 2010,
+        "y": 980,
+        "wires": [
+            [
+                "b873fdb.45d2e"
+            ],
+            [
+                "1f282da9.d03822"
+            ]
+        ]
+    },
+    {
+        "id": "638a097d.1376c8",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "rec_time",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[0]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 920,
+        "y": 1540,
+        "wires": [
+            [
+                "398212e5.9d2d8e"
+            ]
+        ]
+    },
+    {
+        "id": "3b226f6c.40549",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "loop",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "payload[1]",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 910,
+        "y": 1580,
+        "wires": [
+            [
+                "59dc7210.57806c"
+            ]
+        ]
+    },
+    {
+        "id": "c0682f31.c062c",
+        "type": "change",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "recnum_minute",
+                "pt": "global",
+                "to": "recnum",
+                "tot": "msg"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 1850,
+        "y": 1420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6c5b552e.b6766c",
+        "type": "template",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "{{global.recnum_minute}} {{global.recloop}} {{global.card_num}},{{global.device_num}}",
+        "output": "str",
+        "x": 1140,
+        "y": 560,
+        "wires": [
+            [
+                "103de1ce.3149de"
+            ]
+        ]
+    },
+    {
+        "id": "9ac60c6e.4f7ad",
+        "type": "debug",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "recloop",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1770,
+        "y": 1700,
+        "wires": []
+    },
+    {
+        "id": "103de1ce.3149de",
+        "type": "file",
+        "z": "ecbbe1d9.b2a26",
+        "name": "",
+        "filename": "/home/pi/setting_manual",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "true",
+        "encoding": "none",
+        "x": 1390,
+        "y": 540,
+        "wires": [
+            [
+                "2e51a292.e9967e"
+            ]
+        ]
+    },
+    {
+        "id": "6369010d.35b08",
+        "type": "debug",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 2210,
+        "y": 2220,
+        "wires": []
+    },
+    {
+        "id": "337779cb.f2c666",
+        "type": "ui_button",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "group": "67bf5126.871c2",
+        "order": 19,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Reset CRON",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 110,
+        "y": 2160,
+        "wires": [
+            [
+                "f52ef616.38d478"
+            ]
+        ]
+    },
+    {
+        "id": "f52ef616.38d478",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo rm /var/spool/cron/crontabs/root",
+        "addpay": false,
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 370,
+        "y": 2160,
+        "wires": [
+            [
+                "fe6a9f91.e055b"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "430bacd8.3f0104",
+        "type": "template",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "field": "payload",
+        "fieldType": "msg",
+        "format": "handlebars",
+        "syntax": "mustache",
+        "template": "Recording schedule has been reset",
+        "output": "str",
+        "x": 420,
+        "y": 2260,
+        "wires": [
+            [
+                "4323645.174759c"
+            ]
+        ]
+    },
+    {
+        "id": "fe6a9f91.e055b",
+        "type": "exec",
+        "z": "8be184d1.7bb368",
+        "command": "sudo service cron restart",
+        "addpay": "",
+        "append": "",
+        "useSpawn": "false",
+        "timer": "",
+        "oldrc": false,
+        "name": "",
+        "x": 210,
+        "y": 2260,
+        "wires": [
+            [
+                "430bacd8.3f0104"
+            ],
+            [],
+            []
+        ]
+    },
+    {
+        "id": "66cfe458.74e50c",
+        "type": "debug",
+        "z": "8be184d1.7bb368",
+        "name": "",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 980,
+        "y": 300,
+        "wires": []
+    }
+]

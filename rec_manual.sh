@@ -1,0 +1,1 @@
+sudo arecord -f S24_3LE -c 8 -r 16000 -d 50 -D hw:2,0 /mnt/usb1/`date +%Y%m%d`_`date +%H%M%S`.wav
